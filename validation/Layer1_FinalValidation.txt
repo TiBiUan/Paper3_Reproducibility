@@ -1,0 +1,702 @@
+
+Script_CompareLayer1;
+Historical archive:
+/Users/bolton/Desktop/GSP_Paper3/Results/FinalResults/Layer1_Parcellation.mat
+
+Historical metadata checks passed.
+Participants: 875
+Parcellation configurations: 8
+Spectral fractions: 40
+Historical archive contains raw R2 only.
+Historical adjusted R2 and lambda comparisons are unavailable.
+
+========================================
+Configuration: Scale1
+========================================
+Regions: 68
+FC features: 2278
+Metadata and prediction settings: PASSED
+{Dot indexing is not supported for variables of this type.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('Script_CompareLayer1', '/Users/bolton/Desktop/Paper3_Reproducibility/validation/Script_CompareLayer1.m', 218)" style="font-weight:bold">Script_CompareLayer1</a> (<a href="matlab: opentoline('/Users/bolton/Desktop/Paper3_Reproducibility/validation/Script_CompareLayer1.m',218,0)">line 218</a>)
+            double(A.KValues(:)),ExpectedK(:)));
+                   ^^^^^^^^^^^^
+} 
+clc
+diary('Layer1_FinalValidation.txt');
+Script_CompareLayer1;
+Historical archive:
+/Users/bolton/Desktop/GSP_Paper3/Results/FinalResults/Layer1_Parcellation.mat
+
+Historical metadata checks passed.
+Participants: 875
+Parcellation configurations: 8
+Spectral fractions: 40
+Historical archive contains raw R2 only.
+Historical adjusted R2 and lambda comparisons are unavailable.
+
+========================================
+Configuration: Scale1
+========================================
+Regions: 68
+FC features: 2278
+Metadata and prediction settings: PASSED
+Spectral cutoff checks: PASSED
+K range: 2-68
+Maximum actual fraction difference: 0
+Completion and numerical integrity: PASSED
+Completed cutoffs: 40/40
+Cumulative cutoff runtime: 1296.82 seconds
+
+Historical raw R2 comparison:
+  Number of comparisons: 64000
+  Exact matches: 1/64000 (0.001562500%)
+  Maximum absolute difference: 5.63253386154372e-08
+  Mean absolute difference: 1.538668636441934e-09
+  RMSE: 3.083575471812359e-09
+
+Largest R2 discrepancy:
+  K: 2
+  Nominal spectral fraction: 0.025000
+  Actual spectral fraction: 0.029412
+  Outer split: 80
+  Factor: Cognition
+  Session: REST1
+  Direction: Low
+  Historical R2: -0.02793429506525258
+  Reproduced R2: -0.02793423873991396
+  Absolute difference: 5.63253386154372e-08
+
+Five cutoffs with largest discrepancies:
+     K     Fraction        MeanAbs         MaxAbs
+     2     0.029412   2.303756e-10   5.632534e-08
+     3     0.044118   6.379810e-10   3.357096e-08
+    66     0.970588   2.639654e-09   3.101513e-08
+    14     0.205882   8.317513e-10   2.938981e-08
+    65     0.955882   2.776895e-09   2.917624e-08
+
+Full-band low/high equivalence:
+
+Historical full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2_Cova comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band LambdaOpt comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+Full-band equivalence: PASSED
+
+========================================
+Configuration: Scale2
+========================================
+Regions: 114
+FC features: 6441
+Metadata and prediction settings: PASSED
+Spectral cutoff checks: PASSED
+K range: 3-114
+Maximum actual fraction difference: 0
+Completion and numerical integrity: PASSED
+Completed cutoffs: 40/40
+Cumulative cutoff runtime: 1366.27 seconds
+
+Historical raw R2 comparison:
+  Number of comparisons: 64000
+  Exact matches: 2/64000 (0.003125000%)
+  Maximum absolute difference: 9.682649437792179e-08
+  Mean absolute difference: 1.627545479559664e-09
+  RMSE: 3.303831746133566e-09
+
+Largest R2 discrepancy:
+  K: 3
+  Nominal spectral fraction: 0.025000
+  Actual spectral fraction: 0.026316
+  Outer split: 73
+  Factor: Cognition
+  Session: REST1
+  Direction: Low
+  Historical R2: -0.05352171300174557
+  Reproduced R2: -0.05352180982823995
+  Absolute difference: 9.682649437792179e-08
+
+Five cutoffs with largest discrepancies:
+     K     Fraction        MeanAbs         MaxAbs
+     3     0.026316   1.719613e-09   9.682649e-08
+    43     0.377193   1.795062e-09   3.033886e-08
+   105     0.921053   2.133686e-09   2.821822e-08
+   100     0.877193   2.167282e-09   2.810910e-08
+   108     0.947368   2.181894e-09   2.706693e-08
+
+Full-band low/high equivalence:
+
+Historical full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2_Cova comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band LambdaOpt comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+Full-band equivalence: PASSED
+
+========================================
+Configuration: Scale3
+========================================
+Regions: 216
+FC features: 23220
+Metadata and prediction settings: PASSED
+Spectral cutoff checks: PASSED
+K range: 5-216
+Maximum actual fraction difference: 0
+Completion and numerical integrity: PASSED
+Completed cutoffs: 40/40
+Cumulative cutoff runtime: 1606.24 seconds
+
+Historical raw R2 comparison:
+  Number of comparisons: 64000
+  Exact matches: 0/64000 (0.000000000%)
+  Maximum absolute difference: 4.785151053177117e-08
+  Mean absolute difference: 1.531685725931695e-09
+  RMSE: 2.963323303172147e-09
+
+Largest R2 discrepancy:
+  K: 5
+  Nominal spectral fraction: 0.025000
+  Actual spectral fraction: 0.023148
+  Outer split: 24
+  Factor: Cognition
+  Session: REST1
+  Direction: Low
+  Historical R2: -0.02048943036752204
+  Reproduced R2: -0.02048947821903258
+  Absolute difference: 4.785151053177117e-08
+
+Five cutoffs with largest discrepancies:
+     K     Fraction        MeanAbs         MaxAbs
+     5     0.023148   1.005231e-09   4.785151e-08
+   162     0.750000   2.057150e-09   2.388553e-08
+   146     0.675926   1.763835e-09   2.244733e-08
+   124     0.574074   1.653519e-09   2.198573e-08
+   205     0.949074   1.829551e-09   2.170421e-08
+
+Full-band low/high equivalence:
+
+Historical full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2_Cova comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band LambdaOpt comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+Full-band equivalence: PASSED
+
+========================================
+Configuration: Scale4
+========================================
+Regions: 446
+FC features: 99235
+Metadata and prediction settings: PASSED
+Spectral cutoff checks: PASSED
+K range: 11-446
+Maximum actual fraction difference: 0
+Completion and numerical integrity: PASSED
+Completed cutoffs: 40/40
+Cumulative cutoff runtime: 4833.24 seconds
+
+Historical raw R2 comparison:
+  Number of comparisons: 64000
+  Exact matches: 1/64000 (0.001562500%)
+  Maximum absolute difference: 0.004965085101299671
+  Mean absolute difference: 8.833652549059979e-06
+  RMSE: 5.540004354082035e-05
+
+Largest R2 discrepancy:
+  K: 134
+  Nominal spectral fraction: 0.300000
+  Actual spectral fraction: 0.300448
+  Outer split: 81
+  Factor: MentalHealth
+  Session: REST1
+  Direction: High
+  Historical R2: -0.007596479691106772
+  Reproduced R2: -0.002631394589807101
+  Absolute difference: 0.004965085101299671
+
+Five cutoffs with largest discrepancies:
+     K     Fraction        MeanAbs         MaxAbs
+   134     0.300448   7.453669e-06   4.965085e-03
+   279     0.625561   1.471073e-05   2.956877e-03
+   401     0.899103   1.267799e-05   2.381286e-03
+   390     0.874439   1.841216e-05   2.187076e-03
+   435     0.975336   2.021756e-05   1.988078e-03
+
+Full-band low/high equivalence:
+
+Historical full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2_Cova comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band LambdaOpt comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+Full-band equivalence: PASSED
+
+========================================
+Configuration: Scale1_WithSC
+========================================
+Regions: 126
+FC features: 7875
+Metadata and prediction settings: PASSED
+Spectral cutoff checks: PASSED
+K range: 3-126
+Maximum actual fraction difference: 0
+Completion and numerical integrity: PASSED
+Completed cutoffs: 40/40
+Cumulative cutoff runtime: 1383.09 seconds
+
+Historical raw R2 comparison:
+  Number of comparisons: 64000
+  Exact matches: 64000/64000 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Largest R2 discrepancy:
+  K: 3
+  Nominal spectral fraction: 0.025000
+  Actual spectral fraction: 0.023810
+  Outer split: 1
+  Factor: MentalHealth
+  Session: REST1
+  Direction: Low
+  Historical R2: 0.004667172817348963
+  Reproduced R2: 0.004667172817348963
+  Absolute difference: 0
+
+Five cutoffs with largest discrepancies:
+     K     Fraction        MeanAbs         MaxAbs
+     3     0.023810   0.000000e+00   0.000000e+00
+     6     0.047619   0.000000e+00   0.000000e+00
+     9     0.071429   0.000000e+00   0.000000e+00
+    13     0.103175   0.000000e+00   0.000000e+00
+    16     0.126984   0.000000e+00   0.000000e+00
+
+Full-band low/high equivalence:
+
+Historical full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2_Cova comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band LambdaOpt comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+Full-band equivalence: PASSED
+
+========================================
+Configuration: Scale2_WithSC
+========================================
+Regions: 172
+FC features: 14706
+Metadata and prediction settings: PASSED
+Spectral cutoff checks: PASSED
+K range: 4-172
+Maximum actual fraction difference: 0
+Completion and numerical integrity: PASSED
+Completed cutoffs: 40/40
+Cumulative cutoff runtime: 1480.77 seconds
+
+Historical raw R2 comparison:
+  Number of comparisons: 64000
+  Exact matches: 64000/64000 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Largest R2 discrepancy:
+  K: 4
+  Nominal spectral fraction: 0.025000
+  Actual spectral fraction: 0.023256
+  Outer split: 1
+  Factor: MentalHealth
+  Session: REST1
+  Direction: Low
+  Historical R2: 0.009521848539516098
+  Reproduced R2: 0.009521848539516098
+  Absolute difference: 0
+
+Five cutoffs with largest discrepancies:
+     K     Fraction        MeanAbs         MaxAbs
+     4     0.023256   0.000000e+00   0.000000e+00
+     9     0.052326   0.000000e+00   0.000000e+00
+    13     0.075581   0.000000e+00   0.000000e+00
+    17     0.098837   0.000000e+00   0.000000e+00
+    22     0.127907   0.000000e+00   0.000000e+00
+
+Full-band low/high equivalence:
+
+Historical full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2_Cova comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band LambdaOpt comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+Full-band equivalence: PASSED
+
+========================================
+Configuration: Scale3_WithSC
+========================================
+Regions: 274
+FC features: 37401
+Metadata and prediction settings: PASSED
+Spectral cutoff checks: PASSED
+K range: 7-274
+Maximum actual fraction difference: 0
+Completion and numerical integrity: PASSED
+Completed cutoffs: 40/40
+Cumulative cutoff runtime: 1751.80 seconds
+
+Historical raw R2 comparison:
+  Number of comparisons: 64000
+  Exact matches: 52518/64000 (82.059375000%)
+  Maximum absolute difference: 4.711786516509164e-12
+  Mean absolute difference: 2.887957234465333e-15
+  RMSE: 5.302605168082784e-14
+
+Largest R2 discrepancy:
+  K: 144
+  Nominal spectral fraction: 0.525000
+  Actual spectral fraction: 0.525547
+  Outer split: 27
+  Factor: SubstanceUse
+  Session: REST1
+  Direction: High
+  Historical R2: -0.08261272986958179
+  Reproduced R2: -0.08261272987429358
+  Absolute difference: 4.711786516509164e-12
+
+Five cutoffs with largest discrepancies:
+     K     Fraction        MeanAbs         MaxAbs
+   144     0.525547   8.207247e-14   4.711787e-12
+   240     0.875912   1.347977e-14   4.428680e-13
+   226     0.824818   6.270331e-15   3.687051e-13
+   233     0.850365   3.091208e-15   1.132427e-13
+   164     0.598540   1.805431e-15   8.859580e-14
+
+Full-band low/high equivalence:
+
+Historical full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2_Cova comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band LambdaOpt comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+Full-band equivalence: PASSED
+
+========================================
+Configuration: Scale4_WithSC
+========================================
+Regions: 504
+FC features: 126756
+Metadata and prediction settings: PASSED
+Spectral cutoff checks: PASSED
+K range: 13-504
+Maximum actual fraction difference: 0
+Completion and numerical integrity: PASSED
+Completed cutoffs: 40/40
+Cumulative cutoff runtime: 5442.24 seconds
+
+Historical raw R2 comparison:
+  Number of comparisons: 64000
+  Exact matches: 9670/64000 (15.109375000%)
+  Maximum absolute difference: 0.001039983745216411
+  Mean absolute difference: 8.909460944468324e-07
+  RMSE: 9.735382652184785e-06
+
+Largest R2 discrepancy:
+  K: 76
+  Nominal spectral fraction: 0.150000
+  Actual spectral fraction: 0.150794
+  Outer split: 12
+  Factor: ProcessingSpeed
+  Session: REST1
+  Direction: High
+  Historical R2: -0.01884429829636214
+  Reproduced R2: -0.01780431455114573
+  Absolute difference: 0.001039983745216411
+
+Five cutoffs with largest discrepancies:
+     K     Fraction        MeanAbs         MaxAbs
+    76     0.150794   8.102991e-07   1.039984e-03
+   391     0.775794   2.182885e-06   8.628475e-04
+   378     0.750000   1.788442e-06   7.777463e-04
+   328     0.650794   2.013247e-06   5.354006e-04
+   416     0.825397   1.774346e-06   5.288576e-04
+
+Full-band low/high equivalence:
+
+Historical full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2 comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band R2_Cova comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Reproduced full-band LambdaOpt comparison:
+  Number of comparisons: 800
+  Exact matches: 800/800 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+Full-band equivalence: PASSED
+
+========================================
+GLOBAL HISTORICAL COMPARISON
+========================================
+Configuration        Regions         N     Exact       MeanAbs        MaxAbs          RMSE
+Scale1                    68     64000         1  1.538669e-09  5.632534e-08  3.083575e-09
+Scale2                   114     64000         2  1.627545e-09  9.682649e-08  3.303832e-09
+Scale3                   216     64000         0  1.531686e-09  4.785151e-08  2.963323e-09
+Scale4                   446     64000         1  8.833653e-06  4.965085e-03  5.540004e-05
+Scale1_WithSC            126     64000     64000  0.000000e+00  0.000000e+00  0.000000e+00
+Scale2_WithSC            172     64000     64000  0.000000e+00  0.000000e+00  0.000000e+00
+Scale3_WithSC            274     64000     52518  2.887957e-15  4.711787e-12  5.302605e-14
+Scale4_WithSC            504     64000      9670  8.909461e-07  1.039984e-03  9.735383e-06
+
+Global historical raw R2 comparison:
+  Number of comparisons: 512000
+  Exact matches: 190192/512000 (37.146875000%)
+  Maximum absolute difference: 0.004965085101299671
+  Mean absolute difference: 1.216162068279588e-06
+  RMSE: 1.988700118454981e-05
+
+Total finite reproduced results:
+  R2: 512000
+  R2_Cova: 512000
+  LambdaOpt: 512000
+  Total: 1536000
+
+Total cumulative cutoff runtime: 19160.47 seconds
+Total cumulative cutoff runtime: 5.3224 hours
+
+========================================
+CROSS-LAYER REFERENCE COMPARISON
+Layer 1 Scale 3 cortex vs Layer 2 NFD
+========================================
+Cross-layer metadata checks: PASSED
+Shared spectral cutoffs: 21
+Shared K values:
+     5    11    27    43    49    59    65    81    97   103   113   119   135   151   157   167   173   189   205   211   216
+
+Expected comparisons per field: 33600
+
+Cross-layer R2 comparison:
+  Number of comparisons: 33600
+  Exact matches: 33600/33600 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Cross-layer R2_Cova comparison:
+  Number of comparisons: 33600
+  Exact matches: 33600/33600 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Cross-layer LambdaOpt comparison:
+  Number of comparisons: 33600
+  Exact matches: 33600/33600 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Cross-layer lambda discrepancies: 0
+
+Cross-layer R2 with identical lambda comparison:
+  Number of comparisons: 33600
+  Exact matches: 33600/33600 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Cross-layer adjusted R2 with identical lambda comparison:
+  Number of comparisons: 33600
+  Exact matches: 33600/33600 (100.000000000%)
+  Maximum absolute difference: 0
+  Mean absolute difference: 0
+  RMSE: 0
+
+Adjacent-grid selections: 0/0
+
+========================================
+LAYER 1 VALIDATION SUMMARY
+========================================
+Parcellation configurations: 8/8
+Completed cutoff/configurations: 320/320
+Historical R2 comparisons: 512000
+Mean absolute R2 difference: 1.216162068279588e-06
+Maximum absolute R2 difference: 0.004965085101299671
+R2 RMSE: 1.988700118454981e-05
+Cross-layer shared cutoffs: 21
+Cross-layer lambda discrepancies: 0
+
+All archive integrity checks passed.
+All metadata checks passed.
+All full-band equivalence checks passed.
+Numerical reproducibility statistics are available for review.
+No source archives were modified.
+diary off;
