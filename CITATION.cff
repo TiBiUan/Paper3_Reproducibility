@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the accompanying manuscript and the corresponding reproducibility package."
+title: "Methodological choices shape the predictive utility of graph signal processing in neuroimaging: Reproducibility Repository"
+type: software
+authors:
+  - family-names: Bolton
+    given-names: Thomas A. W.
+    email: thomas.bolton@epfl.ch
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/TiBiUan/Paper3_Reproducibility"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25571557"
+    description: "Accompanying code and data archive on Zenodo"
+abstract: >
+  MATLAB code accompanying the manuscript "Methodological choices shape
+  the predictive utility of graph signal processing in neuroimaging".
+  The reproducibility workflow covers seven methodological dimensions,
+  behavioral prediction, structural and functional similarity, statistical
+  analyses, computational figure generation, and validation.
+keywords:
+  - graph signal processing
+  - connectome harmonics
+  - structural connectivity
+  - functional connectivity
+  - functional MRI
+  - behavioral prediction
+  - methodological benchmarking
+  - neuroscience
+  - MATLAB
