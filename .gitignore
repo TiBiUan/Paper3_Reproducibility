@@ -1,0 +1,58 @@
+# Local data, reference archives and generated analysis outputs
+/Inputs/
+/Results/
+/Statistics/
+/Statistics_Behavioral/
+/Statistics_TwoBaselines/
+/Figures/
+/Figures_Reproduced/
+/Paper3_Data/
+/Paper3_NewRun/
+
+# Additional local statistical- or figure-reproduction output directories
+/Statistics_*/
+/Figures_*/
+/Results_*/
+
+# Empirical validation outputs: keep validation code and text reports
+/validation/*.mat
+/validation/figures/
+
+# Local archive packages
+/*.zip
+
+# macOS / Windows metadata
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+desktop.ini
+
+# MATLAB temporary and autosave files
+*.asv
+*.autosave
+*.mlx.autosave
+*.m~
+*.slxc
+
+# MATLAB caches and preferences
+slprj/
+codegen/
+prefdir/
+settings/
+
+# MATLAB crash reports
+matlab_crash_dump.*
+java.log.*
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.log
+
+# Python caches (optional)
+__pycache__/
+*.pyc
