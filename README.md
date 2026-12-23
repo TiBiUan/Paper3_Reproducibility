@@ -218,6 +218,9 @@ Full reruns are computationally demanding: some layers take many hours or days, 
 `examples/Plot_Layer6_TransferFunctions.m` illustrates representative smooth filter responses. It requires the relevant empirical input data but not the prediction archives. Inspect its path and participant/session settings before running:
 
 ```matlab
+ExampleOpts = struct();
+ExampleOpts.DataDirLoad = fullfile(DataDir,'Inputs');
+ExampleOpts.FigureDir = fullfile(WorkDir,'Figures_Reproduced');
 run(fullfile(RepoDir,'examples','Plot_Layer6_TransferFunctions.m'));
 ```
 
