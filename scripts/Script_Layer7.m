@@ -91,12 +91,12 @@ end
 
 if ~isfield(ExecutionOpts,'Root')
 
-    ExecutionOpts.Root = '/Users/bolton/Desktop/Paper3_Reproducibility/Inputs';
+    ExecutionOpts.Root = '/path/to/Inputs';
 end
 
 if ~isfield(ExecutionOpts,'DataDirSave')
 
-    ExecutionOpts.DataDirSave = '/Users/bolton/Desktop/Paper3_Reproducibility/Results';
+    ExecutionOpts.DataDirSave = '/path/to/Results';
 end
 
 if ~isfield(ExecutionOpts,'ValidationMode')
