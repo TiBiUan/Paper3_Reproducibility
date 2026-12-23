@@ -81,15 +81,31 @@
 Root = fileparts(fileparts(mfilename('fullpath')));
 
 addpath(genpath(fullfile(Root,'src')));
-
 addpath(fullfile(Root,'config'));
+addpath(genpath(fullfile(Root,'external')));
 
-DataDirLoad = fullfile(Root,'Inputs');
+if ~exist('ExampleOpts','var') || isempty(ExampleOpts)
+    ExampleOpts = struct();
+end
 
-FigureDir = fullfile(Root,'Figures');
+if ~isfield(ExampleOpts,'DataDirLoad')
+    ExampleOpts.DataDirLoad = fullfile( ...
+        fileparts(Root),'Paper3_Data','Inputs');
+end
+
+if ~isfield(ExampleOpts,'FigureDir')
+    ExampleOpts.FigureDir = fullfile( ...
+        fileparts(Root),'Paper3_NewRun','Figures_Reproduced');
+end
+
+DataDirLoad = ExampleOpts.DataDirLoad;
+
+FigureDir = ExampleOpts.FigureDir;
+
+assert(isfolder(DataDirLoad), ...
+    'Input data directory not found: %s',DataDirLoad);
 
 if ~exist(FigureDir,'dir')
-
     mkdir(FigureDir);
 end
 
